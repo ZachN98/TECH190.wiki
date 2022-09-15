@@ -1,0 +1,1 @@
+My why for this game idea in essence is to see how far I can push myself in development. I am going to be building a 2-d platformer game.
