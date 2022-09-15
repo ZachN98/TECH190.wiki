@@ -1,3 +1,21 @@
 Name: Zach Novicio
 
+Journal 1:
+
 The Nvidia Omniverse is a suite of tools for game developers and artists to use. It is a powerful multi-GPU simulation and collaboration platform for 3-D production. There is Omniverse Create used to create scenes for environments, renders, and characters. Another tool in the Omniverse is Machinima. This tool is used for creating cinematics as well as the ability to collaborate in real-time to animate characters and environments in a virtual reality world. Omniverse Audio2Face is a tool in the Omniverse that essentially simplifies the animation of a 3-D character to match a voice-over track. Omniverse can be connected to sync up with other 3-D production tools as well. Programs like Maya, 3DS Max, Blender, and more all work with the Omniverse connectors. You can work in one program and the work done will be updated into your omniverse model as you work. Like the Metaverse, Omniverse is a virtual reality world which means there will be buying and owning 3-D items. Buying and selling homes, cars, luxury goods, and art. Nvidia CEO Jensen Huang says, "creators will make more things in this virtual world than they do in the real world." Not all worlds created in the Omniverse will be just for gathering and gaming. Jensen claims there will also be worlds created by scientists, creators, and companies. I find the vision of Omniverse very compelling and I am very excited to see what Nvidia does to keep up with the Metaverse.
+
+Journal 2:
+
+This week I spent some time researching a game called CubeWorld. I used to play this game back in 2013 when I was a lot younger and enjoyed it very much. The game gained a lot of popularity as voxel-based games at the time were very popular. This game was slightly different compared to the other voxel-based games that were out. It was open world like many others, but had this free roam aspect that also gave you a sense of direction. There were towns to discover, enemies to kill, food to cook, skills to level up, weapons to customize, and the list goes on. It was very immersive. As I do some research on this game, I now find out that it was only developed by 1 person. It makes sense because there was never an update after the July 2013 update until 2019. 
+But to me, for someone to create a game alone and gain a massive following in a short amount of time is quite the feat. The game was so popular that when news of the long-awaited 6-year update was revealed, Forbes magazine even posted an article telling the news of the update. The developer, Wolfram von Funck, went through some hardships during the initial release of the game. When he opened the shop for people to buy the game hackers DDoS'd the shop which the developer quoted, "As some of you might remember, we got DDoS'ed as soon as we opened the shop. It might sound silly, but this event traumatized me and kind of broke something inside me. I never told anyone about it, and I don't want to go into the details, but I'm dealing with anxiety and depression ever since. Social media didn't improve it, as you might imagine. I'm still not sure if it's a good idea to tell the world about it, but I wanted to give the fans an explanation.” This was a big reason why he halted the development of the game for quite some time and upset a lot of supporters. This for me goes to show why it is important to not try and develop a video game all on your own with no support from others. Especially when the game gains popularity. It becomes you vs. your massive fan base which can be overwhelming to many people. 
+
+Link to sources:
+
+https://www.forbes.com/sites/paultassi/2019/09/07/cube-world-creator-explains-why-it-took-six-years-to-be-released-at-last/?sh=a31740722cea
+
+What I learned in Unity:
+-Learned the basic mechanics of the 2-d platform functions from the unity 2-d tutorial
+-Change player speed, size, color
+-Change certain aspects of the level and sizes of different obstacles
+-Change the size color and speed of enemies and how to move entities around
+
