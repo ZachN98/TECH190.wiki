@@ -4,6 +4,12 @@ Journal 1:
 
 The Nvidia Omniverse is a suite of tools for game developers and artists to use. It is a powerful multi-GPU simulation and collaboration platform for 3-D production. There is Omniverse Create used to create scenes for environments, renders, and characters. Another tool in the Omniverse is Machinima. This tool is used for creating cinematics as well as the ability to collaborate in real-time to animate characters and environments in a virtual reality world. Omniverse Audio2Face is a tool in the Omniverse that essentially simplifies the animation of a 3-D character to match a voice-over track. Omniverse can be connected to sync up with other 3-D production tools as well. Programs like Maya, 3DS Max, Blender, and more all work with the Omniverse connectors. You can work in one program and the work done will be updated into your omniverse model as you work. Like the Metaverse, Omniverse is a virtual reality world which means there will be buying and owning 3-D items. Buying and selling homes, cars, luxury goods, and art. Nvidia CEO Jensen Huang says, "creators will make more things in this virtual world than they do in the real world." Not all worlds created in the Omniverse will be just for gathering and gaming. Jensen claims there will also be worlds created by scientists, creators, and companies. I find the vision of Omniverse very compelling and I am very excited to see what Nvidia does to keep up with the Metaverse.
 
+Links to sources:
+
+https://www.youtube.com/watch?v=dvdB-ndYJBM
+
+https://www.nvidia.com/en-us/omniverse/?ncid=pa-srch-goog-574267&gclid=Cj0KCQjwmouZBhDSARIsALYcouqtxX7dEU-khoLn6m-jlfrAnv9G_BOfw7Xo4X2QY_ruusZA7oOnU1UaAhBzEALw_wcB#cid=ov01_pa-srch-goog_en-us
+
 Journal 2:
 
 This week I spent some time researching a game called CubeWorld. I used to play this game back in 2013 when I was a lot younger and enjoyed it very much. The game gained a lot of popularity as voxel-based games at the time were very popular. This game was slightly different compared to the other voxel-based games that were out. It was open world like many others, but had this free roam aspect that also gave you a sense of direction. There were towns to discover, enemies to kill, food to cook, skills to level up, weapons to customize, and the list goes on. It was very immersive. As I do some research on this game, I now find out that it was only developed by 1 person. It makes sense because there was never an update after the July 2013 update until 2019. 
