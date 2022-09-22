@@ -25,3 +25,14 @@ What I learned in Unity:
 -Change certain aspects of the level and sizes of different obstacles
 -Change the size color and speed of enemies and how to move entities around
 
+Journal 3:
+
+For this week's journal, I decided to take a look at the development of The Elder Scrolls V: Skyrim. This game was released in the fall of 2011 and gained massive popularity throughout the years. Even today is the game still so very popular and loved by the gaming community. I wanted to take a look into the little things they incorporated in the development of this game to make it stand out so much. Nate Purkeypile, a game developer for Bethesda at the time of the development of the game, said during the Game Developer's Conference in 2013, "One thing we noticed was that players were quicker to react negatively to repeated detail elements, as opposed to broad architectural repetition." Game developers refer to this term as art fatigue, or when a game reuses many of the same assets and artwork throughout the progression of the game and causes the player to get bored of the "new" areas of the game. "These warehouses contained fully lit and cluttered rooms to copy, paste, and then arrange to create "new dungeons," says Nate referring to the previous game in The Elder Scrolls franchise. The changes made to reduce art fatigue throughout the progression of the game kept the game feeling fresh and immersive. Another major aspect of Bethesda's development team is that they value the scope of the game over many other characteristics. "You couldn't boil Skyrim down to a six-hour game and expect to provide the same experience. The scope isn't a random attribute of our games; it’s a major feature," said Nate. They take the open-world aspect of the game and go overboard (in a good way) with in-depth exploration throughout the map. Unique weapons are scattered throughout the map hidden behind questlines, as well as certain bosses that are hidden away only to be found through exploration. There is hundreds of hours of gameplay in the Elder Scrolls V: Skyrim and even to this day, it has the attention of thousands of video game players throughout the world.
+ 
+What I learned in Unity:
+-How to acquire assets on the unity store and incorporate them into your own game
+-How to use colliders for objects that your game character needs to collide with
+-Basic scripting for messing with player speed and movement aspects
+Links:
+https://kotaku.com/an-incredibly-in-depth-look-at-the-making-of-skyrim-481342214
+http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html
