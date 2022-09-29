@@ -1,6 +1,10 @@
 Name: Zach Novicio
 
-Journal 1:
+Journal 1: 
+
+LinkedIn Presentation
+
+Journal 2:
 
 The Nvidia Omniverse is a suite of tools for game developers and artists to use. It is a powerful multi-GPU simulation and collaboration platform for 3-D production. There is Omniverse Create used to create scenes for environments, renders, and characters. Another tool in the Omniverse is Machinima. This tool is used for creating cinematics as well as the ability to collaborate in real-time to animate characters and environments in a virtual reality world. Omniverse Audio2Face is a tool in the Omniverse that essentially simplifies the animation of a 3-D character to match a voice-over track. Omniverse can be connected to sync up with other 3-D production tools as well. Programs like Maya, 3DS Max, Blender, and more all work with the Omniverse connectors. You can work in one program and the work done will be updated into your omniverse model as you work. Like the Metaverse, Omniverse is a virtual reality world which means there will be buying and owning 3-D items. Buying and selling homes, cars, luxury goods, and art. Nvidia CEO Jensen Huang says, "creators will make more things in this virtual world than they do in the real world." Not all worlds created in the Omniverse will be just for gathering and gaming. Jensen claims there will also be worlds created by scientists, creators, and companies. I find the vision of Omniverse very compelling and I am very excited to see what Nvidia does to keep up with the Metaverse.
 
@@ -10,7 +14,7 @@ https://www.youtube.com/watch?v=dvdB-ndYJBM
 
 https://www.nvidia.com/en-us/omniverse/?ncid=pa-srch-goog-574267&gclid=Cj0KCQjwmouZBhDSARIsALYcouqtxX7dEU-khoLn6m-jlfrAnv9G_BOfw7Xo4X2QY_ruusZA7oOnU1UaAhBzEALw_wcB#cid=ov01_pa-srch-goog_en-us
 
-Journal 2:
+Journal 3:
 
 This week I spent some time researching a game called CubeWorld. I used to play this game back in 2013 when I was a lot younger and enjoyed it very much. The game gained a lot of popularity as voxel-based games at the time were very popular. This game was slightly different compared to the other voxel-based games that were out. It was open world like many others, but had this free roam aspect that also gave you a sense of direction. There were towns to discover, enemies to kill, food to cook, skills to level up, weapons to customize, and the list goes on. It was very immersive. As I do some research on this game, I now find out that it was only developed by 1 person. It makes sense because there was never an update after the July 2013 update until 2019. 
 But to me, for someone to create a game alone and gain a massive following in a short amount of time is quite the feat. The game was so popular that when news of the long-awaited 6-year update was revealed, Forbes magazine even posted an article telling the news of the update. The developer, Wolfram von Funck, went through some hardships during the initial release of the game. When he opened the shop for people to buy the game hackers DDoS'd the shop which the developer quoted, "As some of you might remember, we got DDoS'ed as soon as we opened the shop. It might sound silly, but this event traumatized me and kind of broke something inside me. I never told anyone about it, and I don't want to go into the details, but I'm dealing with anxiety and depression ever since. Social media didn't improve it, as you might imagine. I'm still not sure if it's a good idea to tell the world about it, but I wanted to give the fans an explanation.” This was a big reason why he halted the development of the game for quite some time and upset a lot of supporters. This for me goes to show why it is important to not try and develop a video game all on your own with no support from others. Especially when the game gains popularity. It becomes you vs. your massive fan base which can be overwhelming to many people. 
@@ -25,7 +29,7 @@ What I learned in Unity:
 -Change certain aspects of the level and sizes of different obstacles
 -Change the size color and speed of enemies and how to move entities around
 
-Journal 3:
+Journal 4:
 
 For this week's journal, I decided to take a look at the development of The Elder Scrolls V: Skyrim. This game was released in the fall of 2011 and gained massive popularity throughout the years. Even today is the game still so very popular and loved by the gaming community. I wanted to take a look into the little things they incorporated in the development of this game to make it stand out so much. Nate Purkeypile, a game developer for Bethesda at the time of the development of the game, said during the Game Developer's Conference in 2013, "One thing we noticed was that players were quicker to react negatively to repeated detail elements, as opposed to broad architectural repetition." Game developers refer to this term as art fatigue, or when a game reuses many of the same assets and artwork throughout the progression of the game and causes the player to get bored of the "new" areas of the game. "These warehouses contained fully lit and cluttered rooms to copy, paste, and then arrange to create "new dungeons," says Nate referring to the previous game in The Elder Scrolls franchise. The changes made to reduce art fatigue throughout the progression of the game kept the game feeling fresh and immersive. Another major aspect of Bethesda's development team is that they value the scope of the game over many other characteristics. "You couldn't boil Skyrim down to a six-hour game and expect to provide the same experience. The scope isn't a random attribute of our games; it’s a major feature," said Nate. They take the open-world aspect of the game and go overboard (in a good way) with in-depth exploration throughout the map. Unique weapons are scattered throughout the map hidden behind questlines, as well as certain bosses that are hidden away only to be found through exploration. There is hundreds of hours of gameplay in the Elder Scrolls V: Skyrim and even to this day, it has the attention of thousands of video game players throughout the world.
  
@@ -36,3 +40,15 @@ What I learned in Unity:
 Links:
 https://kotaku.com/an-incredibly-in-depth-look-at-the-making-of-skyrim-481342214
 http://blog.joelburgess.com/2013/04/skyrims-modular-level-design-gdc-2013.html
+
+Journal 5:
+
+For this week's journal, I wanted to take some time to dive into the concept of ray tracing, and how it changes the aspects of lighting in video games. 
+Before we get into the topic, I should probably explain the concept of ray tracing. Ray tracing is a lighting technique that enhances the level of realism in video games. It takes the light that is in the video game and emulates the way it refracts and reflects in the real world. These lighting changes may sound minuscule, but the visual changes it creates in the video game environment are immense. Before ray tracing, game developers usually used light sources that were "baked-in". In other words, they placed light sources in the video game and relied on the GPU to calculate light behavior during the rendering process. With this, games looked good, some looked very close to photorealistic. However, with ray tracing, this lighting technique brings photorealism in video games to an entirely new level. Jon Martindale states in his article on ray tracing, "Ray tracing’s fundamental similarity to real life makes it an extremely realistic 3D rendering technique, even making blocky games like Minecraft look near photo-realistic in the right conditions." Ray tracing is a very demanding graphical option for most GPUs. It is slowly becoming the standard in today's video games. As time goes on, ray tracing will become a much more viable option for consumers to use on their video game systems. 
+
+What I learned in Unity:
+-How to create the ability for your character to shoot projectiles in-game using scripting methods
+
+Links:
+https://www.youtube.com/watch?v=PUpC44Q64zY
+https://www.digitaltrends.com/computing/what-is-ray-tracing/
