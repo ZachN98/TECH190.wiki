@@ -52,3 +52,11 @@ What I learned in Unity:
 Links:
 https://www.youtube.com/watch?v=PUpC44Q64zY
 https://www.digitaltrends.com/computing/what-is-ray-tracing/
+
+Journal 6: 
+
+This week I decided to dedicate my time towards learning unity only. As the midterm approaches, I figure the time is more wisely spent in unity 2d. This week I spent time learning how to add levels into the game since my game will have 5 levels. Starting out adding levels to the game. It is made easier if you add physical boundaries to each separate level to keep your player from falling off the map. If you don't add the boundaries, you will have to add some more sophisticated camera code so that the camera doesn't move outside the game boundaries. Next we will have to decide where we want to end the level, and then add a checkpoint where it ends so unity can trigger the ending of the level. For this checkpoint I will most likely use a checkered flag. To do this, we will add a default square sprite into the scene and convert it to the checkered flag and change the size of the flag to fit the game (increase pixels). Next, we will add a box collider so it can actually detect when we reach the finish line of the level, as well as an audio source so that the game makes a sound to indicate the finish of the level. To finish the checkpoint we will need to add our own C# script to take care of the rest. This includes loading the next level as well as playing the sound effect. Before this we want to select to finish object, add a box collider and set it to trigger since we dont want to actually collide with the flag. We want to be able to walk through it. Once the script it complete, we now have to save our current scene because a scene is essentially a level. Ideally we want to rename the scene to "Level 1" then duplicate it to save time and edit the next scene from the template of level 1 and rename it "Level 2" and so on. This is a brief description and will be more elaborate in the midterm write up.
+
+Links to tutorial used: 
+
+https://www.youtube.com/watch?v=dO5BzWYqEdY&t=343
