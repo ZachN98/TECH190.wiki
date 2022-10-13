@@ -60,3 +60,26 @@ This week I decided to dedicate my time towards learning unity only. As the midt
 Links to tutorial used: 
 
 https://www.youtube.com/watch?v=dO5BzWYqEdY&t=343
+
+Journal 7:
+For this weeks journal I will continue to focus on unity. One aspect I will have in my game is wall jumping. To start this process we will need to start by adding a method called isGrounded() that returns a boolean value. Inside the method, we will use a RaycastHit2d variable to detect if we are facing a box collider. There is a certain length we will use for the Raycast detection which will just be the length of the player's hitbox. In this case the ray (box) will be facing towards the ground to detect if the player is grounded. The isGrounded() method is as follows.
+
+private bool isGrounded()
+    {
+        RaycastHit2D raycastHit = Physics2D.BoxCast(boxCollider.bounds.center, boxCollider.bounds.size, 0, Vector2.down, 0.1f, groundLayer); 
+        return raycastHit.collider != null;
+    } 
+
+As you can see we used box casting in conjunction with the ray cast variable since we are going to be using the player hitbox for detection. (More description in the midterm write-up).
+Next, we will need to detect when the player is on a wall so we will create another method called onWall(). We will use the same format as the isGrounded method but we will tweak some arguments which will look like this. 
+
+private bool onWall()
+    {
+        RaycastHit2D raycastHit = Physics2D.BoxCast(boxCollider.bounds.center, boxCollider.bounds.size, 0, new Vector2(transform.localScale.x, 0), 0.1f, wallLayer);
+        return raycastHit.collider != null;
+    }
+As you can see, the method is very similar besides the 4th and 6th arguments. These have been changed to detect if the player is in contact with a wall. Hence the argument "new Vector2(transform.localScale.x, 0)" instead of "Vector2.down" and changed the groundLayer to wallLayer. Now the first steps of wall jumping are complete. The game now knows when the player is on the ground and touching a wall.
+
+Links to sources: 
+
+https://www.youtube.com/watch?v=_UBpkdKlJzE
