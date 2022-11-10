@@ -91,4 +91,29 @@ Journal 9: N/A (at the moment)
 
 Journal 10: N/A (at the moment)
 
-Journal 11: This week's journal I will focus on the camera aspect of the game. There are a couple of different ways you can have the camera follow the character. The first way I will talk about this will be by following the character through each room. If this is how you would like to design your game, this is how you would achieve this. You will create 2 scripts in visual studio. One named door and one named CameraController. Obviously, they don't to be named this but it will make it easier in the long run if you wish to switch camera methods. The door script is a script that triggers through a game object called door. This game object will have a boxcollider2d, the script itself, and a rigidbody2d. 
+Journal 11: This week's journal I will focus on the camera aspect of the game. There are a couple of different ways you can have the camera follow the character. The first way I will talk about this will be by following the character through each room. If this is how you would like to design your game, this is how you would achieve this. You will create 2 scripts in visual studio. One named door and one named CameraController. Obviously, they don't to be named this but it will make it easier in the long run if you wish to switch camera methods. The door script is a script that triggers through a game object called door. This game object will have a boxcollider2d, the script itself, and a rigidbody2d. The door script will contain the following code:
+
+using UnityEngine;
+
+public class Door : MonoBehaviour
+{
+    [SerializeField] private Transform previousRoom;
+    [SerializeField] private Transform nextRoom;
+    [SerializeField] private CameraController cam;
+
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.tag == "Player")
+        {
+            if (collision.transform.position.x < transform.position.x)
+                cam.MoveToNewRoom(nextRoom);
+            else
+            {
+                cam.MoveToNewRoom(previousRoom);
+            }
+        }
+    }
+}
+
+This code creates 3 variables. 
