@@ -116,4 +116,25 @@ public class Door : MonoBehaviour
     }
 }
 
-This code creates 3 variables. previousRoom, nextRoom, and cam. Cam is a camera controller object which is connected to the MainCamera game object. This script works in conjunction
+This code creates 3 variables. previousRoom, nextRoom, and cam. Cam is a camera controller object which is connected to the MainCamera game object. This script works in conjunction with the CameraController script which is also needed for this process to work. This script contains the following code:
+
+using UnityEngine;
+
+public class CameraController : MonoBehaviour
+{
+    [SerializeField] private float speed;
+    private float currentPosX;
+    private Vector3 velocity = Vector3.zero;
+
+    private void Update()
+    {
+        transform.position = Vector3.SmoothDamp(transform.position, new Vector3(currentPosX, transform.position.y, transform.position.z), ref velocity, speed);
+    }
+
+    public void MoveToNewRoom(Transform _newRoom)
+    {
+        currentPosX = _newRoom.position.x;
+    }
+}
+
+For these to work together, you will need to attach the room you want to transfer the camera to as the next room in the unity variable in the script section and the room you are currently leaving as previous room. This is one way you can move your camera around.
