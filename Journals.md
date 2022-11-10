@@ -86,3 +86,9 @@ As you can see, the method is very similar besides the 4th and 6th arguments. Th
 Links to sources: 
 
 https://www.youtube.com/watch?v=_UBpkdKlJzE
+
+Journal 9: N/A (at the moment)
+
+Journal 10: N/A (at the moment)
+
+Journal 11: This week's journal I will focus on the camera aspect of the game. There are a couple of different ways you can have the camera follow the character. The first way I will talk about this will be by following the character through each room. If this is how you would like to design your game, this is how you would achieve this. You will create 2 scripts in visual studio. One named door and one named CameraController. Obviously, they don't to be named this but it will make it easier in the long run if you wish to switch camera methods. The door script is a script that triggers through a game object called door. This game object will have a boxcollider2d, the script itself, and a rigidbody2d. 
