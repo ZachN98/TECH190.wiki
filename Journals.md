@@ -116,4 +116,4 @@ public class Door : MonoBehaviour
     }
 }
 
-This code creates 3 variables. 
+This code creates 3 variables. previousRoom, nextRoom, and cam. Cam is a camera controller object which is connected to the MainCamera game object. This script works in conjunction
