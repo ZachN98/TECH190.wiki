@@ -87,7 +87,7 @@ Links to sources:
 
 https://www.youtube.com/watch?v=_UBpkdKlJzE
 
-Journal 9: N/A (at the moment)
+Journal 9: This week I am going to take a look into the unity tilemap and tile pallet. These 2 tools make map-making and storyboarding your game very easy. The tile map lays out a grid pattern over the scene view of your game. This allows you to make sure everything is nice and tidy as you lay out the map with the ground patterns that you choose. With the tile pallet, you can trim certain images you would like to use for your ground, as well as background. One thing to remember when using this is that you must add box colliders to wherever you place the ground images. Otherwise, your player will fall through the ground.
 
 Journal 10: N/A (at the moment)
 
